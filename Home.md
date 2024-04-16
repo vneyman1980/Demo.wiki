@@ -12,3 +12,5 @@ git add .  (space is needed) add all of your changes
 
 git status (shows were u are locally)
 
+when editing file, do file save (git status doesn't see it)
+
