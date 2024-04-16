@@ -1,5 +1,7 @@
-Welcome to the Demo wiki!
-add code commands here
+to clone brand new repo, go to c:\ (cmd) and clone from there, it will create a folder by itself of the c:\ and add files 
+plus it will add the .git
+
+if you do the same from VS code, don't forget to dir and cd into it
 
 protect your code
 
