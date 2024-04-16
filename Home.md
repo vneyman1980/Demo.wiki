@@ -20,5 +20,7 @@ git commit . -m "Remove duplicated directory"
  git branch --delete <branchname>
 git push origin <your-git-branch> (typically 'master', but not always)
 
+git log (show logging of what happened)
+
 
 
