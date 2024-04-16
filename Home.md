@@ -16,6 +16,8 @@ when editing file, do file save (git status doesn't see it)
 
 git rm -r one-of-the-directories // This deletes from filesystem
 git commit . -m "Remove duplicated directory"
+
+ git branch --delete <branchname>
 git push origin <your-git-branch> (typically 'master', but not always)
 
 
