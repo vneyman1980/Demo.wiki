@@ -25,6 +25,7 @@ git push origin <your-git-branch> (typically 'master', but not always)
 git log (show logging of what happened)
 
 git branch readme-update (creates a new branch)
+git switch -c readme-update (creates a new branch and switches)
 local branch and remote branch names should be the same
 
 
