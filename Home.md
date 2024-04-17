@@ -14,7 +14,7 @@ git add .  (space is needed) add all of your changes
 
 git status (shows were u are locally)
 
-git log --oneilne
+git log --oneline (shows all commits per line, 1 commit per line"
 
 when editing file, do file save (git status doesn't see it)
 
