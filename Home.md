@@ -16,6 +16,8 @@ git status (shows were u are locally)
 
 when editing file, do file save (git status doesn't see it)
 
+git add -p  (this patch commands allows u to see individual lines that were added, vs ++72 lines )
+
 git rm -r one-of-the-directories // This deletes from filesystem
 git commit . -m "Remove duplicated directory"
 
