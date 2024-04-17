@@ -24,5 +24,7 @@ git push origin <your-git-branch> (typically 'master', but not always)
 
 git log (show logging of what happened)
 
+git branch readme-update (creates a new branch)
+
 
 
