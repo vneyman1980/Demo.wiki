@@ -42,4 +42,6 @@ git diff main slow-down
 
 git reset HEAD~ (uncommit one commit, if you want to do 2 for example, replace ~w 2, files are moved from committed to working staging area, use ls and git status commands"
 
+git reset --hard (hash u want) deletes and reverts
+
 
