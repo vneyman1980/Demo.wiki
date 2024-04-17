@@ -32,5 +32,10 @@ git checkout (command is used to switch (and optionally create) to a branch
 
 local branch and remote branch names should be the same
 
+git diff
+git diff HEAD  (looks at staging to the HEAd which is the last commit)
+git diff (paste hash 1, paste hash 2)
+git diff origin/main main
+git diff main slow-down
 
 
