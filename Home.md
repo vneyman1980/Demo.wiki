@@ -26,6 +26,8 @@ git log (show logging of what happened)
 
 git branch readme-update (creates a new branch)
 git switch -c readme-update (creates a new branch and switches)
+git checkout (command is used to switch (and optionally create) to a branch
+
 local branch and remote branch names should be the same
 
 
