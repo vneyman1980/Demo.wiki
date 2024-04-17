@@ -14,6 +14,8 @@ git add .  (space is needed) add all of your changes
 
 git status (shows were u are locally)
 
+git log --oneilne
+
 when editing file, do file save (git status doesn't see it)
 
 git add -p  (this patch commands allows u to see individual lines that were added, vs ++72 lines )
