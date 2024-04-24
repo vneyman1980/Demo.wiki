@@ -1,6 +1,8 @@
 to clone brand new repo, go to c:\ (cmd) and clone from there, it will create a folder by itself of the c:\ and add files 
 plus it will add the .git
 
+git clone https://github.com/vneyman1980/Demo.git (to copy Demo repo, if  Demo folder off C is not created already, it will be)
+
 if you do the same from VS code, don't forget to dir and cd into it
 
 protect your code
